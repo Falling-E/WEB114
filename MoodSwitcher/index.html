@@ -1,0 +1,53 @@
+<!-- Luke Myzer 11/19/2026 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <script src="mood.js"></script>
+    <title>mood switcher</title>
+    <style> 
+
+    button {
+        width:300px;
+        padding: 20px 20px;
+        font-size: 20px;
+        border: 2px solid #000000;
+        border-radius:10px;
+        background-color: #5c4599;
+        color: white;
+        cursor: pointer;
+    }
+
+    </style>
+
+
+</head>
+<body>
+    <h1>Why is textContent safer than innerHTML?</h1>
+    <p>Because it only uses plain text and doesn't execute HTML as code.</p>
+
+    <h1>How are HTML elements connected to JavaScript variables using DOM selection?</h1>
+    <p>By using ids and using getElementsById or querySelector and make them a variable in js</p>
+
+    <h1>What would happen to the text box with id="text" if I added this line to the code above it? text.textContent = "Hello!"</h1>
+    <p>it would say hello</p>
+
+    <h1>This theme will change when you click the button</h1>
+
+
+
+
+
+    <h1 id="title">Choose a mood</h1>
+
+    <p id="quote">Click a button to change the color of the webpage.</p>
+<div>
+    <button class="mood-btn" data-mood="happyButton">Happy</button>
+    <button class="mood-btn" data-mood="angryButton">Angry</button>
+    <button class="mood-btn" data-mood="calmButton">Calm</button>
+    <button class="mood-btn" data-mood="sadButton">Sad</button>
+</div>
+
+</body>
+</html>
