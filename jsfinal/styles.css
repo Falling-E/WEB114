@@ -1,0 +1,25 @@
+/* Luke Myzer 12/11/2026 */
+button {
+    width:300px;
+    padding: 20px 20px;
+    font-size: 20px;
+    border: 2px solid #000000;
+    border-radius:10px;
+    background-color: #5c4599;
+    color: white;
+    cursor: pointer;
+}    
+/* makes the quote display area same colors as the buttons */
+
+#quoteDisplay {
+    width: 560px;
+    height: 300px;
+    border: 2px solid #000000;
+    border-radius:10px;
+    background-color: #5c4599;
+    color: white;
+    padding: 20px;
+    font-size: 30px;
+    text-align: center;
+}
+/*The buttons are basic buttons. The quote display area is styled to match the button colors. I made sure to use colors that out contrastthe text colors.*/
